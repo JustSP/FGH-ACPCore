@@ -1,0 +1,24 @@
+{
+  "name": "@adobe/cordova-acpcore",
+  "version": "0.0.1",
+  "description": "Adobe Experience Platform - Core plugin for Cordova apps.",
+  "cordova": {
+    "id": "cordova-acpcore",
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  },
+  "keywords": [
+    "cordova",
+    "adobe",
+    "core",
+    "acpcore",
+    "marketing",
+    "ecosystem:cordova",
+    "cordova-ios",
+    "cordova-android"
+  ],
+  "author": "Adobe",
+  "license": "ISC"
+}

@@ -1,0 +1,27 @@
+buildscript {
+    repositories {
+            mavenCentral()
+            google()
+			mavenLocal()
+        maven { url "https://maven.fabric.io/public" }
+        maven { url "https://maven.google.com" }
+    }
+    dependencies {
+        classpath ("com.google.gms:google-services:4.4.1")
+        classpath ("com.android.tools.build:gradle:8.3.1")
+    }
+}
+
+repositories {
+            mavenCentral()
+            google()
+       }
+
+dependencies {
+
+    implementation("com.adobe.marketing.mobile:campaign:1.+")
+    implementation("com.adobe.marketing.mobile:userprofile:1.+")
+    implementation("com.adobe.marketing.mobile:sdk-core:1.+")
+    implementation ("com.google.firebase:firebase-core:21.1.1")    
+    implementation("com.google.firebase:firebase-messaging:23.4.1")
+}
